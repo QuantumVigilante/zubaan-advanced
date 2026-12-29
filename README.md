@@ -4,8 +4,6 @@
 
 A salesperson says the processing fee is zero. The loan agreement lists ₹2,500 plus tax. Zubaan pairs the spoken promise with the written clause, shows the difference, and helps you ask for clarification in writing.
 
-Built for the **Sarvam Year-End Hackathon · Save More Money** track.
-
 ![Zubaan showing a processing fee contradiction with the relevant line highlighted on the fictional sample agreement](docs/evidence.png)
 
 *Fictional loan example showing how document highlighting works.*
