@@ -1,4 +1,4 @@
-# Zubaan Advanced
+# Zubaan
 
 **Check what you were promised against what you’re about to sign.**
 
