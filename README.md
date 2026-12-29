@@ -1,8 +1,35 @@
-# Zubaan · Before you sign
+# Zubaan Advanced
 
-Check spoken promises against the written agreement. Built for parents and first-time buyers, with English and Hindi interfaces, Sarvam speech and source evidence you can inspect.
+**Check what you were promised against what you’re about to sign.**
 
-For Windows upgrades start with **UPDATE-WINDOWS.md**. This release changes both backend and frontend. Preserve your existing .env. The release ZIP contains only .env.example, and the launcher leaves existing .env files untouched.
+A salesperson says the processing fee is zero. The loan agreement lists ₹2,500 plus tax. Zubaan pairs the spoken promise with the written clause, shows the difference, and helps you ask for clarification in writing.
+
+Built for the **Sarvam Year-End Hackathon · Save More Money** track.
+
+![Zubaan showing a processing fee contradiction with the relevant line highlighted on the fictional sample agreement](docs/evidence.png)
+
+*Fictional loan example showing how document highlighting works.*
+
+## Try it in a minute
+
+1. Open Zubaan and pick **The zero-fee loan**.
+2. Select **Check these promises**. The sample confirms **1 of 4** promises in writing.
+3. Select the processing fee, annual fee waiver, and early closure findings. Follow each one to its clause.
+4. Switch to **हिन्दी**, turn on **Parent mode**, or download the question card to take into the conversation.
+
+The fictional examples run without a key. Their verdicts are authored and checked against the sample texts. Custom comparisons and speech use Sarvam.
+
+## How a live check works
+
+| Stage | What Zubaan does |
+| --- | --- |
+| Capture | Record a short pitch, upload a WAV, or type the spoken promises. |
+| Read | Upload a PDF, JPG, or PNG and review extracted text, amounts, and reading order. |
+| Compare | Extract individual promises, compare each against the supplied terms, and review the verdicts for missed conditions. |
+| Verify | Check each evidence quote against the source and highlight its location. Unverified findings are marked **Check manually**. |
+| Ask | Download a question card, or hear an explanation in your preferred language. |
+
+**Quick links** · [Windows setup](UPDATE-WINDOWS.md) · [Deploy on Render](DEPLOY.md) · [Verification report](evaluation/REPORT.md)
 
 ## Run
 
