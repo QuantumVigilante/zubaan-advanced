@@ -1,0 +1,130 @@
+[
+  {
+    "id": "loan-en",
+    "pitch": "The processing fee is ₹0.\nThere is no annual service fee.\nYou can close the loan anytime without a penalty.\nThe repayment term is 24 months.",
+    "paper": "FICTIONAL PERSONAL LOAN • SAMPLE ONLY\nProcessing fee: ₹2,500, excluding applicable taxes.\nAnnual service fee: ₹500. This fee is waived only if annual spending exceeds ₹1,00,000.\nEarly closure is permitted after 12 instalments. A charge of 3% of the outstanding principal applies.\nRepayment term: 24 months.",
+    "language": "en-IN",
+    "expected": [
+      {
+        "promise": "The processing fee is ₹0.",
+        "verdict": "contradicted"
+      },
+      {
+        "promise": "There is no annual service fee.",
+        "verdict": "contradicted"
+      },
+      {
+        "promise": "You can close the loan anytime without a penalty.",
+        "verdict": "contradicted"
+      },
+      {
+        "promise": "The repayment term is 24 months.",
+        "verdict": "in_writing"
+      }
+    ]
+  },
+  {
+    "id": "loan-hi",
+    "pitch": "प्रोसेसिंग शुल्क ₹0 है।\nकोई सालाना सेवा शुल्क नहीं है।\nआप कभी भी बिना जुर्माने के ऋण बंद कर सकते हैं।\nऋण चुकाने की अवधि 24 महीने है।",
+    "paper": "FICTIONAL PERSONAL LOAN • SAMPLE ONLY\nProcessing fee: ₹2,500, excluding applicable taxes.\nAnnual service fee: ₹500. This fee is waived only if annual spending exceeds ₹1,00,000.\nEarly closure is permitted after 12 instalments. A charge of 3% of the outstanding principal applies.\nRepayment term: 24 months.",
+    "language": "hi-IN",
+    "expected": [
+      {
+        "promise": "प्रोसेसिंग शुल्क ₹0 है।",
+        "verdict": "contradicted"
+      },
+      {
+        "promise": "कोई सालाना सेवा शुल्क नहीं है।",
+        "verdict": "contradicted"
+      },
+      {
+        "promise": "आप कभी भी बिना जुर्माने के ऋण बंद कर सकते हैं।",
+        "verdict": "contradicted"
+      },
+      {
+        "promise": "ऋण चुकाने की अवधि 24 महीने है।",
+        "verdict": "in_writing"
+      }
+    ]
+  },
+  {
+    "id": "insurance-en",
+    "pitch": "Pre-existing conditions are covered from day one.\nEvery year you get a free dental check-up.\nEmergency ambulance expenses are covered up to ₹2,000 per hospitalisation.",
+    "paper": "FICTIONAL HEALTH POLICY • SAMPLE ONLY\nPre-existing conditions are covered after a waiting period of 36 months of continuous cover.\nRoom rent is limited to ₹5,000 per day.\nEmergency ambulance expenses are covered up to ₹2,000 per hospitalisation.",
+    "language": "en-IN",
+    "expected": [
+      {
+        "promise": "Pre-existing conditions are covered from day one.",
+        "verdict": "contradicted"
+      },
+      {
+        "promise": "Every year you get a free dental check-up.",
+        "verdict": "not_found"
+      },
+      {
+        "promise": "Emergency ambulance expenses are covered up to ₹2,000 per hospitalisation.",
+        "verdict": "in_writing"
+      }
+    ]
+  },
+  {
+    "id": "insurance-hi",
+    "pitch": "पहले से मौजूद बीमारियाँ पहले दिन से कवर हैं।\nहर साल दाँतों की मुफ्त जाँच मिलेगी।\nहर अस्पताल भर्ती पर आपातकालीन एम्बुलेंस खर्च ₹2,000 तक कवर है।",
+    "paper": "FICTIONAL HEALTH POLICY • SAMPLE ONLY\nPre-existing conditions are covered after a waiting period of 36 months of continuous cover.\nRoom rent is limited to ₹5,000 per day.\nEmergency ambulance expenses are covered up to ₹2,000 per hospitalisation.",
+    "language": "hi-IN",
+    "expected": [
+      {
+        "promise": "पहले से मौजूद बीमारियाँ पहले दिन से कवर हैं।",
+        "verdict": "contradicted"
+      },
+      {
+        "promise": "हर साल दाँतों की मुफ्त जाँच मिलेगी।",
+        "verdict": "not_found"
+      },
+      {
+        "promise": "हर अस्पताल भर्ती पर आपातकालीन एम्बुलेंस खर्च ₹2,000 तक कवर है।",
+        "verdict": "in_writing"
+      }
+    ]
+  },
+  {
+    "id": "subscription-en",
+    "pitch": "Cancel anytime and get a full refund.\nIt renews automatically every 12 months.\nA personal tutor is included.",
+    "paper": "FICTIONAL LEARNING SUBSCRIPTION • SAMPLE ONLY\nYou may cancel at any time. A full refund is available only within 7 days of purchase and before accessing any lesson.\nThe subscription renews automatically every 12 months.\nSupport is available by email on weekdays, 9 am to 5 pm.",
+    "language": "en-IN",
+    "expected": [
+      {
+        "promise": "Cancel anytime and get a full refund.",
+        "verdict": "contradicted"
+      },
+      {
+        "promise": "It renews automatically every 12 months.",
+        "verdict": "in_writing"
+      },
+      {
+        "promise": "A personal tutor is included.",
+        "verdict": "not_found"
+      }
+    ]
+  },
+  {
+    "id": "subscription-hi",
+    "pitch": "कभी भी रद्द करें और पूरा पैसा वापस पाएँ।\nसदस्यता हर 12 महीने में अपने आप नवीनीकृत होती है।\nइसमें एक निजी शिक्षक भी मिलेगा।",
+    "paper": "FICTIONAL LEARNING SUBSCRIPTION • SAMPLE ONLY\nYou may cancel at any time. A full refund is available only within 7 days of purchase and before accessing any lesson.\nThe subscription renews automatically every 12 months.\nSupport is available by email on weekdays, 9 am to 5 pm.",
+    "language": "hi-IN",
+    "expected": [
+      {
+        "promise": "कभी भी रद्द करें और पूरा पैसा वापस पाएँ।",
+        "verdict": "contradicted"
+      },
+      {
+        "promise": "सदस्यता हर 12 महीने में अपने आप नवीनीकृत होती है।",
+        "verdict": "in_writing"
+      },
+      {
+        "promise": "इसमें एक निजी शिक्षक भी मिलेगा।",
+        "verdict": "not_found"
+      }
+    ]
+  }
+]

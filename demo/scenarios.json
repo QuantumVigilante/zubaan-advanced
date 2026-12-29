@@ -1,0 +1,230 @@
+[
+  {
+    "id": "loan",
+    "title": "The zero-fee loan",
+    "subtitle": "A fee, a conditional waiver and an early-exit penalty.",
+    "paper": "FICTIONAL PERSONAL LOAN • SAMPLE ONLY\nProcessing fee: ₹2,500, excluding applicable taxes.\nAnnual service fee: ₹500. This fee is waived only if annual spending exceeds ₹1,00,000.\nEarly closure is permitted after 12 instalments. A charge of 3% of the outstanding principal applies.\nRepayment term: 24 months.",
+    "en": {
+      "pitch": "The processing fee is ₹0.\nThere is no annual service fee.\nYou can close the loan anytime without a penalty.\nThe repayment term is 24 months.",
+      "findings": [
+        {
+          "promise": "The processing fee is ₹0.",
+          "verdict": "contradicted",
+          "quote": "Processing fee: ₹2,500, excluding applicable taxes.",
+          "explanation": "The document charges ₹2,500 before taxes. The quoted amount differs by ₹2,500.",
+          "question": "Will you waive the processing fee and confirm the total including tax in writing?",
+          "category": "fee",
+          "condition": null
+        },
+        {
+          "promise": "There is no annual service fee.",
+          "verdict": "contradicted",
+          "quote": "Annual service fee: ₹500. This fee is waived only if annual spending exceeds ₹1,00,000.",
+          "explanation": "The waiver has a spending condition. Otherwise the annual fee is ₹500.",
+          "question": "What annual spending is required for the waiver, and how is it measured?",
+          "category": "eligibility",
+          "condition": "Waiver requires annual spending above ₹1,00,000."
+        },
+        {
+          "promise": "You can close the loan anytime without a penalty.",
+          "verdict": "contradicted",
+          "quote": "Early closure is permitted after 12 instalments. A charge of 3% of the outstanding principal applies.",
+          "explanation": "Closure starts after 12 instalments and costs 3% of the outstanding principal.",
+          "question": "When can I close the loan, and what would the total closure charge be?",
+          "category": "cancellation",
+          "condition": null
+        },
+        {
+          "promise": "The repayment term is 24 months.",
+          "verdict": "in_writing",
+          "quote": "Repayment term: 24 months.",
+          "explanation": "The document confirms a 24-month term.",
+          "question": "Please include the full instalment schedule with this 24-month term.",
+          "category": "timing",
+          "condition": null
+        }
+      ]
+    },
+    "hi": {
+      "pitch": "प्रोसेसिंग शुल्क ₹0 है।\nकोई सालाना सेवा शुल्क नहीं है।\nआप कभी भी बिना जुर्माने के ऋण बंद कर सकते हैं।\nऋण चुकाने की अवधि 24 महीने है।",
+      "findings": [
+        {
+          "promise": "प्रोसेसिंग शुल्क ₹0 है।",
+          "verdict": "contradicted",
+          "quote": "Processing fee: ₹2,500, excluding applicable taxes.",
+          "explanation": "दस्तावेज़ में कर के अलावा ₹2,500 शुल्क है। बताई गई राशि में ₹2,500 का अंतर है।",
+          "question": "क्या आप प्रोसेसिंग शुल्क माफ करके कर सहित पूरी राशि लिखित में देंगे?",
+          "category": "fee",
+          "condition": null
+        },
+        {
+          "promise": "कोई सालाना सेवा शुल्क नहीं है।",
+          "verdict": "contradicted",
+          "quote": "Annual service fee: ₹500. This fee is waived only if annual spending exceeds ₹1,00,000.",
+          "explanation": "छूट पाने के लिए सालाना खर्च ₹1,00,000 से अधिक होना चाहिए। वरना ₹500 शुल्क है।",
+          "question": "शुल्क में छूट के लिए कितना सालाना खर्च जरूरी है और इसे कैसे गिना जाएगा?",
+          "category": "eligibility",
+          "condition": "छूट के लिए सालाना खर्च ₹1,00,000 से अधिक होना चाहिए।"
+        },
+        {
+          "promise": "आप कभी भी बिना जुर्माने के ऋण बंद कर सकते हैं।",
+          "verdict": "contradicted",
+          "quote": "Early closure is permitted after 12 instalments. A charge of 3% of the outstanding principal applies.",
+          "explanation": "ऋण 12 किस्तों के बाद बंद हो सकता है। बचे हुए मूलधन पर 3% शुल्क है।",
+          "question": "मैं ऋण कब बंद कर सकता हूँ और कुल कितना शुल्क देना होगा?",
+          "category": "cancellation",
+          "condition": null
+        },
+        {
+          "promise": "ऋण चुकाने की अवधि 24 महीने है।",
+          "verdict": "in_writing",
+          "quote": "Repayment term: 24 months.",
+          "explanation": "दस्तावेज़ में 24 महीने की अवधि लिखी है।",
+          "question": "कृपया इन 24 महीनों की पूरी किस्त सूची भी दें।",
+          "category": "timing",
+          "condition": null
+        }
+      ]
+    }
+  },
+  {
+    "id": "insurance",
+    "title": "The day-one cover",
+    "subtitle": "Waiting periods and a benefit absent from the policy.",
+    "paper": "FICTIONAL HEALTH POLICY • SAMPLE ONLY\nPre-existing conditions are covered after a waiting period of 36 months of continuous cover.\nRoom rent is limited to ₹5,000 per day.\nEmergency ambulance expenses are covered up to ₹2,000 per hospitalisation.",
+    "en": {
+      "pitch": "Pre-existing conditions are covered from day one.\nEvery year you get a free dental check-up.\nEmergency ambulance expenses are covered up to ₹2,000 per hospitalisation.",
+      "findings": [
+        {
+          "promise": "Pre-existing conditions are covered from day one.",
+          "verdict": "contradicted",
+          "quote": "Pre-existing conditions are covered after a waiting period of 36 months of continuous cover.",
+          "explanation": "The policy requires 36 months of continuous cover first.",
+          "question": "Which conditions are excluded during the first 36 months?",
+          "category": "coverage",
+          "condition": null
+        },
+        {
+          "promise": "Every year you get a free dental check-up.",
+          "verdict": "not_found",
+          "quote": null,
+          "explanation": "The supplied policy does not mention a dental check-up benefit.",
+          "question": "Where does the policy specify the annual dental check-up benefit?",
+          "category": "coverage",
+          "condition": null
+        },
+        {
+          "promise": "Emergency ambulance expenses are covered up to ₹2,000 per hospitalisation.",
+          "verdict": "in_writing",
+          "quote": "Emergency ambulance expenses are covered up to ₹2,000 per hospitalisation.",
+          "explanation": "The policy states the same limit and per-hospitalisation condition.",
+          "question": "What documents do I need to claim ambulance expenses?",
+          "category": "coverage",
+          "condition": null
+        }
+      ]
+    },
+    "hi": {
+      "pitch": "पहले से मौजूद बीमारियाँ पहले दिन से कवर हैं।\nहर साल दाँतों की मुफ्त जाँच मिलेगी।\nहर अस्पताल भर्ती पर आपातकालीन एम्बुलेंस खर्च ₹2,000 तक कवर है।",
+      "findings": [
+        {
+          "promise": "पहले से मौजूद बीमारियाँ पहले दिन से कवर हैं।",
+          "verdict": "contradicted",
+          "quote": "Pre-existing conditions are covered after a waiting period of 36 months of continuous cover.",
+          "explanation": "पॉलिसी में लगातार 36 महीने के कवर के बाद लाभ मिलता है।",
+          "question": "पहले 36 महीनों में किन बीमारियों का इलाज कवर नहीं होगा?",
+          "category": "coverage",
+          "condition": null
+        },
+        {
+          "promise": "हर साल दाँतों की मुफ्त जाँच मिलेगी।",
+          "verdict": "not_found",
+          "quote": null,
+          "explanation": "दी गई पॉलिसी में दाँतों की जाँच का लाभ नहीं लिखा है।",
+          "question": "सालाना दाँतों की जाँच का लाभ पॉलिसी में कहाँ लिखा है?",
+          "category": "coverage",
+          "condition": null
+        },
+        {
+          "promise": "हर अस्पताल भर्ती पर आपातकालीन एम्बुलेंस खर्च ₹2,000 तक कवर है।",
+          "verdict": "in_writing",
+          "quote": "Emergency ambulance expenses are covered up to ₹2,000 per hospitalisation.",
+          "explanation": "पॉलिसी में हर भर्ती पर यही सीमा लिखी है।",
+          "question": "एम्बुलेंस खर्च के दावे के लिए कौन से दस्तावेज़ चाहिए?",
+          "category": "coverage",
+          "condition": null
+        }
+      ]
+    }
+  },
+  {
+    "id": "subscription",
+    "title": "The cancel-anytime plan",
+    "subtitle": "A refund condition and a clear billing term.",
+    "paper": "FICTIONAL LEARNING SUBSCRIPTION • SAMPLE ONLY\nYou may cancel at any time. A full refund is available only within 7 days of purchase and before accessing any lesson.\nThe subscription renews automatically every 12 months.\nSupport is available by email on weekdays, 9 am to 5 pm.",
+    "en": {
+      "pitch": "Cancel anytime and get a full refund.\nIt renews automatically every 12 months.\nA personal tutor is included.",
+      "findings": [
+        {
+          "promise": "Cancel anytime and get a full refund.",
+          "verdict": "contradicted",
+          "quote": "You may cancel at any time. A full refund is available only within 7 days of purchase and before accessing any lesson.",
+          "explanation": "Cancellation is allowed anytime, but a full refund has a 7-day limit and requires no lessons to have been accessed.",
+          "question": "Can I receive a refund after opening a lesson or after seven days?",
+          "category": "cancellation",
+          "condition": null
+        },
+        {
+          "promise": "It renews automatically every 12 months.",
+          "verdict": "in_writing",
+          "quote": "The subscription renews automatically every 12 months.",
+          "explanation": "The renewal frequency and automatic billing agree.",
+          "question": "How do I stop automatic renewal before the next charge?",
+          "category": "timing",
+          "condition": null
+        },
+        {
+          "promise": "A personal tutor is included.",
+          "verdict": "not_found",
+          "quote": null,
+          "explanation": "There is no personal tutor benefit in the supplied terms.",
+          "question": "Please show where a personal tutor is included and what sessions I receive.",
+          "category": "other",
+          "condition": null
+        }
+      ]
+    },
+    "hi": {
+      "pitch": "कभी भी रद्द करें और पूरा पैसा वापस पाएँ।\nसदस्यता हर 12 महीने में अपने आप नवीनीकृत होती है।\nइसमें एक निजी शिक्षक भी मिलेगा।",
+      "findings": [
+        {
+          "promise": "कभी भी रद्द करें और पूरा पैसा वापस पाएँ।",
+          "verdict": "contradicted",
+          "quote": "You may cancel at any time. A full refund is available only within 7 days of purchase and before accessing any lesson.",
+          "explanation": "पूरा पैसा केवल खरीद के 7 दिनों के भीतर और कोई पाठ खोले बिना वापस मिलता है।",
+          "question": "पाठ खोलने या सात दिन बीतने के बाद क्या पैसा वापस मिलेगा?",
+          "category": "cancellation",
+          "condition": null
+        },
+        {
+          "promise": "सदस्यता हर 12 महीने में अपने आप नवीनीकृत होती है।",
+          "verdict": "in_writing",
+          "quote": "The subscription renews automatically every 12 months.",
+          "explanation": "दस्तावेज़ में यही नवीनीकरण अवधि लिखी है।",
+          "question": "अगले भुगतान से पहले अपने आप होने वाला नवीनीकरण कैसे रोकूँ?",
+          "category": "timing",
+          "condition": null
+        },
+        {
+          "promise": "इसमें एक निजी शिक्षक भी मिलेगा।",
+          "verdict": "not_found",
+          "quote": null,
+          "explanation": "दी गई शर्तों में निजी शिक्षक का लाभ नहीं है।",
+          "question": "निजी शिक्षक और मिलने वाली कक्षाओं की जानकारी कहाँ लिखी है?",
+          "category": "other",
+          "condition": null
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,3 @@
+Processing fee: ₹2,500
+Annual fee: ₹500
+Late payment fee: ₹300
